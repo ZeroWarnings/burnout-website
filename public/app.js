@@ -191,7 +191,7 @@
     var label = document.querySelector("[data-latest-label]");
     if (label) label.textContent = "Download " + version;
     var meta = document.querySelector("[data-latest-meta]");
-    if (meta) meta.textContent = "Version " + version + ". Open source, under the MIT licence.";
+    if (meta) meta.textContent = "Version " + version + ". Open source, under the GPL-3.0-or-later licence.";
   }
 
   function showFailure() {
