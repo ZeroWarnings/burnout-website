@@ -1,7 +1,7 @@
 # The site of Burnout
 
 This repository holds the website of
-[Burnout](https://github.com/Stiven-Gjekaj/burnout), a tool that writes a
+[Burnout](https://github.com/ZeroWarnings/burnout), a tool that writes a
 bootable USB drive from the command line. Vercel serves it at
 <https://burnout-cli.vercel.app>.
 
@@ -40,8 +40,8 @@ Vercel builds the project `burnout-cli` from this repository. A push to
 
 The text follows the Burnout documents, and it uses ASD-STE100 Simplified
 Technical English. Each claim on the page comes from the
-[README](https://github.com/Stiven-Gjekaj/burnout/blob/main/README.md) or the
-[roadmap](https://github.com/Stiven-Gjekaj/burnout/blob/main/docs/roadmap.md)
+[README](https://github.com/ZeroWarnings/burnout/blob/main/README.md) or the
+[roadmap](https://github.com/ZeroWarnings/burnout/blob/main/docs/roadmap.md)
 of Burnout. Change the page when those documents change.
 
 After a change to `art/og.svg`, render the preview image again:
