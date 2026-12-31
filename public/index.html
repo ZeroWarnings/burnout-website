@@ -31,7 +31,7 @@
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Windows, macOS, Linux",
     "url": "https://burnout-cli.vercel.app/",
-    "downloadUrl": "https://github.com/Stiven-Gjekaj/burnout/releases/latest",
+    "downloadUrl": "https://github.com/ZeroWarnings/burnout/releases/latest",
     "license": "https://www.gnu.org/licenses/gpl-3.0.html",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     "author": { "@type": "Person", "name": "Stiven Gjekaj" }
@@ -49,7 +49,7 @@
         <a class="wide" href="#use">Use</a>
         <a class="wide" href="#safety">Safety</a>
         <a class="wide" href="#faq">FAQ</a>
-        <a class="gh" href="https://github.com/Stiven-Gjekaj/burnout">GitHub</a>
+        <a class="gh" href="https://github.com/ZeroWarnings/burnout">GitHub</a>
       </nav>
     </div>
   </header>
@@ -64,7 +64,7 @@
           <div class="get">
             <p class="get-label" data-install-label>Install with Homebrew</p>
             <div class="cmd">
-              <code data-install-command>brew install stiven-gjekaj/tap/burnout</code>
+              <code data-install-command>brew install zerowarnings/tap/burnout</code>
               <button type="button" class="copy" data-copy-from="[data-install-command]" aria-label="Copy the install command">Copy</button>
             </div>
           </div>
@@ -225,8 +225,8 @@ Type yes to go on:</span>
             </tbody>
           </table>
         </div>
-        <p class="fallback" data-fallback hidden>The page could not read the latest release from GitHub. Open <a href="https://github.com/Stiven-Gjekaj/burnout/releases/latest">the latest release</a> to download a binary.</p>
-        <noscript><p class="fallback">Open <a href="https://github.com/Stiven-Gjekaj/burnout/releases/latest">the latest release on GitHub</a> to download a binary.</p></noscript>
+        <p class="fallback" data-fallback hidden>The page could not read the latest release from GitHub. Open <a href="https://github.com/ZeroWarnings/burnout/releases/latest">the latest release</a> to download a binary.</p>
+        <noscript><p class="fallback">Open <a href="https://github.com/ZeroWarnings/burnout/releases/latest">the latest release on GitHub</a> to download a binary.</p></noscript>
 
         <div class="grid2 checks">
           <div class="card">
@@ -234,7 +234,7 @@ Type yes to go on:</span>
             <p>The checksum says that the file arrived whole:</p>
             <pre><code>shasum -a 256 -c SHA256SUMS --ignore-missing</code></pre>
             <p>The attestation says that the file came out of the Burnout repository, from the commit that the tag names, through the release workflow:</p>
-            <pre><code>gh attestation verify burnout-<span data-version>&lt;version&gt;</span>-aarch64-apple-darwin --repo Stiven-Gjekaj/burnout</code></pre>
+            <pre><code>gh attestation verify burnout-<span data-version>&lt;version&gt;</span>-aarch64-apple-darwin --repo ZeroWarnings/burnout</code></pre>
           </div>
           <div class="card">
             <h3>The warning that a browser download brings</h3>
@@ -256,13 +256,13 @@ Type yes to go on:</span>
           <div class="card">
             <h3>Homebrew</h3>
             <p>On macOS and on Linux.</p>
-            <div class="cmd"><code>brew install stiven-gjekaj/tap/burnout</code><button type="button" class="copy" data-copy="brew install stiven-gjekaj/tap/burnout" aria-label="Copy the Homebrew command">Copy</button></div>
+            <div class="cmd"><code>brew install zerowarnings/tap/burnout</code><button type="button" class="copy" data-copy="brew install zerowarnings/tap/burnout" aria-label="Copy the Homebrew command">Copy</button></div>
           </div>
           <div class="card">
             <h3>Scoop</h3>
             <p>On Windows.</p>
-            <div class="cmd"><code>scoop bucket add stiven-gjekaj https://github.com/Stiven-Gjekaj/scoop-bucket</code><button type="button" class="copy" data-copy="scoop bucket add stiven-gjekaj https://github.com/Stiven-Gjekaj/scoop-bucket" aria-label="Copy the command that adds the bucket">Copy</button></div>
-            <div class="cmd"><code>scoop install stiven-gjekaj/burnout</code><button type="button" class="copy" data-copy="scoop install stiven-gjekaj/burnout" aria-label="Copy the Scoop install command">Copy</button></div>
+            <div class="cmd"><code>scoop bucket add zerowarnings https://github.com/ZeroWarnings/scoop-bucket</code><button type="button" class="copy" data-copy="scoop bucket add zerowarnings https://github.com/ZeroWarnings/scoop-bucket" aria-label="Copy the command that adds the bucket">Copy</button></div>
+            <div class="cmd"><code>scoop install zerowarnings/burnout</code><button type="button" class="copy" data-copy="scoop install zerowarnings/burnout" aria-label="Copy the Scoop install command">Copy</button></div>
           </div>
           <div class="card">
             <h3>winget</h3>
@@ -344,7 +344,7 @@ Checked each file through a new mount of its volume against the SHA-256 that it 
           <div class="card">
             <h3>You supply the operating system</h3>
             <p>Burnout downloads no operating system, hosts none, and gives you a licence for none. A Windows installation needs a licence from Microsoft.</p>
-            <p>Read <a href="https://github.com/Stiven-Gjekaj/burnout/blob/main/TERMS.md">the terms</a> before you run Burnout.</p>
+            <p>Read <a href="https://github.com/ZeroWarnings/burnout/blob/main/TERMS.md">the terms</a> before you run Burnout.</p>
           </div>
         </div>
       </div>
@@ -379,11 +379,11 @@ Checked each file through a new mount of its volume against the SHA-256 that it 
         </details>
         <details>
           <summary>What is not tested yet?</summary>
-          <p>Windows mode is tested on Arm64. An x64 machine and the firmware of a physical PC are not tested yet. <a href="https://github.com/Stiven-Gjekaj/burnout/blob/main/docs/roadmap.md">The roadmap</a> records each measurement.</p>
+          <p>Windows mode is tested on Arm64. An x64 machine and the firmware of a physical PC are not tested yet. <a href="https://github.com/ZeroWarnings/burnout/blob/main/docs/roadmap.md">The roadmap</a> records each measurement.</p>
         </details>
         <details>
           <summary>Where do I report a problem?</summary>
-          <p>In <a href="https://github.com/Stiven-Gjekaj/burnout/issues">the issues of the repository</a>. Give the command, the full output, and the system.</p>
+          <p>In <a href="https://github.com/ZeroWarnings/burnout/issues">the issues of the repository</a>. Give the command, the full output, and the system.</p>
         </details>
       </div>
     </section>
@@ -395,11 +395,11 @@ Checked each file through a new mount of its volume against the SHA-256 that it 
         <span>Burnout</span>
       </a>
       <nav aria-label="Project links">
-        <a href="https://github.com/Stiven-Gjekaj/burnout">Source</a>
-        <a href="https://github.com/Stiven-Gjekaj/burnout/releases">Releases</a>
-        <a href="https://github.com/Stiven-Gjekaj/burnout/blob/main/docs/roadmap.md">Roadmap</a>
-        <a href="https://github.com/Stiven-Gjekaj/burnout/blob/main/TERMS.md">Terms</a>
-        <a href="https://github.com/Stiven-Gjekaj/burnout/issues">Report a problem</a>
+        <a href="https://github.com/ZeroWarnings/burnout">Source</a>
+        <a href="https://github.com/ZeroWarnings/burnout/releases">Releases</a>
+        <a href="https://github.com/ZeroWarnings/burnout/blob/main/docs/roadmap.md">Roadmap</a>
+        <a href="https://github.com/ZeroWarnings/burnout/blob/main/TERMS.md">Terms</a>
+        <a href="https://github.com/ZeroWarnings/burnout/issues">Report a problem</a>
       </nav>
       <p class="fine">Burnout is open source under the GPL-3.0-or-later licence. Copyright 2026 Stiven Gjekaj.</p>
     </div>

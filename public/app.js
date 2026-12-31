@@ -9,7 +9,7 @@
 (function () {
   "use strict";
 
-  var REPO = "Stiven-Gjekaj/burnout";
+  var REPO = "ZeroWarnings/burnout";
   var API = "https://api.github.com/repos/" + REPO + "/releases/latest";
   var CACHE_KEY = "burnout-latest-release";
   var CACHE_MS = 15 * 60 * 1000;
@@ -25,11 +25,11 @@
   ];
 
   var INSTALL = {
-    macOS: { label: "Install with Homebrew", command: "brew install stiven-gjekaj/tap/burnout" },
-    Linux: { label: "Install with Homebrew", command: "brew install stiven-gjekaj/tap/burnout" },
+    macOS: { label: "Install with Homebrew", command: "brew install zerowarnings/tap/burnout" },
+    Linux: { label: "Install with Homebrew", command: "brew install zerowarnings/tap/burnout" },
     Windows: {
       label: "Install with Scoop, in PowerShell",
-      command: "scoop bucket add stiven-gjekaj https://github.com/Stiven-Gjekaj/scoop-bucket; scoop install stiven-gjekaj/burnout"
+      command: "scoop bucket add zerowarnings https://github.com/ZeroWarnings/scoop-bucket; scoop install zerowarnings/burnout"
     }
   };
 
