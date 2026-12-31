@@ -234,7 +234,9 @@ Type yes to go on:</span>
             <p>The checksum says that the file arrived whole:</p>
             <pre><code>shasum -a 256 -c SHA256SUMS --ignore-missing</code></pre>
             <p>The attestation says that the file came out of the Burnout repository, from the commit that the tag names, through the release workflow:</p>
-            <pre><code>gh attestation verify burnout-<span data-version>&lt;version&gt;</span>-aarch64-apple-darwin --repo ZeroWarnings/burnout</code></pre>
+            <pre><code>gh attestation verify burnout-&lt;version&gt;-aarch64-apple-darwin --repo ZeroWarnings/burnout</code></pre>
+            <p>Version 3.4.2 and each earlier version are from before the move of the repository to ZeroWarnings, and their attestation names the old owner:</p>
+            <pre><code>gh attestation verify burnout-3.4.2-aarch64-apple-darwin --owner Stiven-Gjekaj --signer-repo Stiven-Gjekaj/burnout</code></pre>
           </div>
           <div class="card">
             <h3>The warning that a browser download brings</h3>
